@@ -10,5 +10,5 @@ This report is designed to:
 4) Support management in making strategic business decisions based on real data.
 ## Dashboard
 ![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/Executive%20View.png?raw=true)
-![image alt]()
+![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/Revenue%20View.png?raw=true)
 ![image alt]()
