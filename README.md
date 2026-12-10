@@ -9,6 +9,7 @@ This report is designed to:
 3) Identify key areas for improvement in pricing, demand forecasting and guest experience.
 4) Support management in making strategic business decisions based on real data.
 ## Dashboard :
-![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/Executive%20View.png?raw=true)
-![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/Revenue%20View.png?raw=true)
-![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/B%20&%20O%20View.png?raw=true)
+<img width="1262" height="746" alt="Executive View" src="https://github.com/user-attachments/assets/c791f57b-e7d6-4f73-aa29-cb1c67198ad9" />
+<img width="1263" height="747" alt="Revenue View" src="https://github.com/user-attachments/assets/2b3afec4-2dd9-423f-a1f8-2d4093050d3a" />
+<img width="1261" height="745" alt="B   O View" src="https://github.com/user-attachments/assets/d2ee5374-ed32-4816-9ee4-9049773e3a4b" />
+
