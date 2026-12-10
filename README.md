@@ -8,3 +8,5 @@ This report is designed to:
 2) Analyze historical trends in revenue, bookings, occupancy and customer ratings.
 3) Identify key areas for improvement in pricing, demand forecasting and guest experience.
 4) Support management in making strategic business decisions based on real data.
+## Dashboard
+![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/Executive%20View.png?raw=true)
