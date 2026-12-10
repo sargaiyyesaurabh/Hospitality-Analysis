@@ -11,4 +11,4 @@ This report is designed to:
 ## Dashboard
 ![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/Executive%20View.png?raw=true)
 ![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/Revenue%20View.png?raw=true)
-![image alt]()
+![image alt](https://github.com/sargaiyyesaurabh/Hospitality-Analysis/blob/main/B%20&%20O%20View.png?raw=true)
