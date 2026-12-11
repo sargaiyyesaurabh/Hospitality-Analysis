@@ -17,12 +17,11 @@
 | 4 | Total Successful Bookings | SUM(fact_aggregated_bookings[successful_bookings]) | To get the total succesful bookings happened for all hotels |
 | 5 | Occupancy % | DIVIDE([Total Successful Bookings],[Total Capacity],0) | Occupancy means total successful bookings happened to the total rooms available(capacity) |
 | 6 | Average Rating | AVERAGE(fact_bookings[ratings_given]) | Get the average ratings given by the customers |
-| 7 | No of days | DATEDIFF(MIN(dim_date[date]),MAX(dim_date[date]),DAY)+1 | To get the total number of days present in the data.
-In our case, we have data from May to July. So 92 days. |
+| 7 | No of days | DATEDIFF(MIN(dim_date[date]),MAX(dim_date[date]),DAY)+1 | To get the total number of days present in the data.In our case, we have data from May to July. So 92 days. |
 | 8 | Total cancelled bookings | CALCULATE([Total Bookings],fact_bookings[booking_status]="Cancelled") | To get the"Cancelled" bookings out of all Total bookings happened |
 | 9 | Cancellation % | DIVIDE([Total cancelled bookings],[Total Bookings]) | calculating the cancellation percentage |
 | 10 | Total Checked Out | CALCULATE([Total Bookings],fact_bookings[booking_status]="Checked Out") | To get the successful 'Checked out' bookings out of all Total bookings happened |
-| 11 | Total no show bookings | CALCULATE([Total Bookings],fact_bookings[booking_status]="No Show") | To get the"No Show" bookings out of all Total bookings happened <br> ("No show" means those customers who neither cancelled nor attend to their booked rooms) |
+| 11 | Total no show bookings | CALCULATE([Total Bookings],fact_bookings[booking_status]="No Show") | To get the"No Show" bookings out of all Total bookings happened<br>("No show" means those customers who neither cancelled nor attend to their booked rooms) |
 | 12 |  |  |  |
 | 13 |  |  |  |
 | 14 |  |  |  |
