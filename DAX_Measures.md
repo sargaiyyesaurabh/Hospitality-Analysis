@@ -11,9 +11,9 @@
 
 | Sr.No | Measures | Dax Formula | Description |         
 | :--- | :--- | :--- | :--- |
-| 1 | Revenue | SUM(fact_bookings[revenue_realized]) | To get the total revenue_realized |
-| 2 | Total Bookings | COUNT(fact_bookings[booking_id]) | To get the total number of bookings happened |
-| 3 | Total Capacity | SUM(fact_aggregated_bookings[capacity]) | To get the total capacity of rooms present in hotels |
+| 1 | Revenue | Revenue = SUM(fact_bookings[revenue_realized]) | To get the total revenue_realized |
+| 2 | Total Bookings | Total Bookings = COUNT(fact_bookings[booking_id]) | To get the total number of bookings happened |
+| 3 | Total Capacity | Total Capacity = SUM(fact_aggregated_bookings[capacity]) | To get the total capacity of rooms present in hotels |
 | 4 |  |  |  |
 | 5 |  |  |  |
 | 6 |  |  |  |
