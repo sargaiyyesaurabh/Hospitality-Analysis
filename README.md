@@ -8,6 +8,12 @@ This report is designed to:
 2) Analyze historical trends in revenue, bookings, occupancy and customer ratings.
 3) Identify key areas for improvement in pricing, demand forecasting and guest experience.
 4) Support management in making strategic business decisions based on real data.
+## Tools & Skills Used
+* **Power BI Desktop:** Built an interactive, multi-page report (Executive View, Revenue View, and Booking & Occupancy View) with custom navigation buttons and dynamic slicers.
+* **DAX (Data Analysis Expressions):** Created custom KPI measures including **RevPAR**, **ADR**, **Occupancy %**, **Realisation %**, **Cancellation %**, and **Net Revenue Lost**.
+* **Power Query & Data Modeling:** Cleaned raw hospitality datasets, standardized date and room class tables, and built a star-schema data model.
+* **Data Visualization & Storytelling:** Designed executive KPI cards, decomposition visuals, and trend charts to highlight revenue leakage and booking behavior.
+
 ## Dashboard :
 <img width="1265" height="747" alt="Executive" src="https://github.com/user-attachments/assets/18b22a31-724d-4683-bc39-5d89caad5e88" />
 <img width="1265" height="750" alt="Revenue" src="https://github.com/user-attachments/assets/786ce59c-9a20-4190-9112-edc3301b9e00" />
