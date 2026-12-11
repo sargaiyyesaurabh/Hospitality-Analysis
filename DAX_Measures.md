@@ -31,8 +31,8 @@
 | 18 | DBRN | DIVIDE([Total Bookings], [No of days]) | This metrics tells on average how many rooms are booked for a day considering a time period. |
 | 19 | DSRN | DIVIDE([Total Capacity], [No of days]) | This metrics tells on average how many rooms are ready to sell for a day considering a time period. |
 | 20 | DURN | DIVIDE([Total Checked Out],[No of days]) | This metric tells on average how many rooms are succesfully utilized by customers for a day considering a time period. |
-| 21 | Revenue WoW change % | VAR selv = IF(HASONEFILTER(dim_date[wn]),SELECTEDVALUE(dim_date[wn]),MAX(dim_date[wn])) <br> VAR revcw = CALCULATE([Revenue],dim_date[wn]= selv) <br> VAR revpw =  CALCULATE([Revenue],FILTER(ALL(dim_date),dim_date[wn]= selv-1)) <br> RETURN <br> DIVIDE(revcw,revpw,0)-1 | To get the revenue change percentage week over week. <br> Here, <br> revcw  for current week <BR> revpw for previous week |
-| 22 |  |  |  |
+| 21 | Revenue WoW change % | VAR selv = IF(HASONEFILTER(dim_date[wn]),SELECTEDVALUE(dim_date[wn]),MAX(dim_date[wn])) <br> VAR revcw = CALCULATE([Revenue],dim_date[wn]= selv) <br> VAR revpw =  CALCULATE([Revenue],FILTER(ALL(dim_date),dim_date[wn]= selv-1)) <br> RETURN <br> DIVIDE(revcw,revpw,0)-1 | To get the revenue change percentage week over week. <br> Here, <br> revcw  for current week <br> revpw for previous week |
+| 22 | Occupancy WoW change % | VAR selv = IF(HASONEFILTER(dim_date[wn]),SELECTEDVALUE(dim_date[wn]),MAX(dim_date[wn])) <br> VAR revcw = CALCULATE([Occupancy %],dim_date[wn]= selv) <br> VAR revpw =  CALCULATE([Occupancy %],FILTER(ALL(dim_date),dim_date[wn]= selv-1)) <br> RETURN <br> DIVIDE(revcw,revpw,0)-1 | To get the occupancy change percentage week over week. <br> Here, <br> revcw  for current week <br> revpw for previous week |
 | 23 |  |  |  |
 | 24 |  |  |  |
 | 25 |  |  |  |
