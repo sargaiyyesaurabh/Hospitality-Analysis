@@ -4,7 +4,7 @@
 
 | Sr.No | Calculated Column Name | Dax Formula | Description |
 |  :--- |          :---          | :---        | :---        |
-|  1    |   wn                   | wn= WEEKNUM(dim_date[date])  | To get the week number from the corresponding date |
+|  1    |   wn                   | wn= WEEKNUM(dim_date[date])        | To get the week number from the corresponding date |
 |  2    |   day type             | day type = <br> VAR wkd = WEEKDAY(dim_date[date],1) <br> RETURN IF(wkd>5,"Weekend", "Weekday") | Based on the feedback from stakeholder, we consider Friday and Saturday as weekend and weekdays from Sunday to Thurdsay. In PowerBI, Sunday weekday number is 1, Monday is 2 and so on. So, if weekday number is greater than 5, then weekend or else weekday |
 
 ## Measures
