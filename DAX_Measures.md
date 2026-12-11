@@ -2,8 +2,8 @@
 
 ## Calculated Columns
 
-| Sr.No |
-wn = WEEKNUM(dim_date[date])
+| Sr.No | Calculated Column Name | Dax Formula | Description |
+|  1    |   wn = WEEKNUM(dim_date[date]) | To get the week number from the corresponding date |
 
 
 
