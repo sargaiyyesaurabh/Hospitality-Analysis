@@ -13,5 +13,6 @@ This report is designed to:
 <img width="1263" height="747" alt="Revenue View" src="https://github.com/user-attachments/assets/2b3afec4-2dd9-423f-a1f8-2d4093050d3a" />
 <img width="1261" height="745" alt="B   O View" src="https://github.com/user-attachments/assets/d2ee5374-ed32-4816-9ee4-9049773e3a4b" />
 <img width="1322" height="742" alt="Info View" src="https://github.com/user-attachments/assets/3a8c7c81-eabf-4d5f-9873-7c10c535630b" />
+
 # Insights from the Dashboard
 
