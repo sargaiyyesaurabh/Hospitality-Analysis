@@ -9,9 +9,10 @@ This report is designed to:
 3) Identify key areas for improvement in pricing, demand forecasting and guest experience.
 4) Support management in making strategic business decisions based on real data.
 ## Dashboard :
-<img width="1260" height="742" alt="Executive View" src="https://github.com/user-attachments/assets/b1f750fd-ee36-4239-8111-ca33531d2622" />
-<img width="1263" height="745" alt="Revenue View" src="https://github.com/user-attachments/assets/26194fe3-3c1f-408b-8961-50b74d11e024" />
-<img width="1265" height="747" alt="B O View" src="https://github.com/user-attachments/assets/5f50232e-d2ee-4851-aa5a-e9253013e11d" />
+<img width="1265" height="747" alt="Executive" src="https://github.com/user-attachments/assets/18b22a31-724d-4683-bc39-5d89caad5e88" />
+<img width="1265" height="750" alt="Revenue" src="https://github.com/user-attachments/assets/786ce59c-9a20-4190-9112-edc3301b9e00" />
+<img width="1265" height="750" alt="B O" src="https://github.com/user-attachments/assets/f76a760f-6113-4950-8526-8e52ebd480ff" />
+
 
 ## Insights from the Dashboard
 
